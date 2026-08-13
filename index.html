@@ -12,7 +12,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
@@ -20,14 +20,32 @@
   <body>
     <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
 
+    <svg class="icon-sprite" aria-hidden="true" focusable="false">
+      <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+        <path d="M5 19 19 5M9 5h10v10" />
+      </symbol>
+      <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+        <path d="M12 4v16m-6-6 6 6 6-6" />
+      </symbol>
+      <symbol id="icon-arrow-down-right" viewBox="0 0 24 24">
+        <path d="m5 5 14 14m-10 0h10V9" />
+      </symbol>
+      <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+        <path d="M12 20V4m-6 6 6-6 6 6" />
+      </symbol>
+    </svg>
+
     <div class="page-noise" aria-hidden="true"></div>
     <div class="page-orb page-orb--one" aria-hidden="true"></div>
     <div class="page-orb page-orb--two" aria-hidden="true"></div>
 
     <header class="site-header" data-header>
       <a class="brand" href="#inicio" aria-label="Man Space — início">
-        <span class="brand__mark" aria-hidden="true">M</span>
-        <span class="brand__name">MAN<span>SPACE</span></span>
+        <span class="brand__lockup" aria-hidden="true">
+          <span class="brand__monogram">M</span>
+          <span class="brand__wordmark">MAN SPACE</span>
+          <span class="brand__descriptor"><i></i>MALE CONCEPT<i></i></span>
+        </span>
       </a>
 
       <nav class="primary-nav" aria-label="Navegação principal" data-nav>
@@ -44,7 +62,9 @@
         rel="noreferrer"
       >
         <span>Agendar</span>
-        <span class="header-booking__arrow" aria-hidden="true">↗</span>
+        <span class="header-booking__arrow" aria-hidden="true">
+          <svg class="icon"><use href="#icon-arrow-up-right"></use></svg>
+        </span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
@@ -66,7 +86,7 @@
         target="_blank"
         rel="noreferrer"
       >
-        Marcar a minha visita <span aria-hidden="true">↗</span>
+        Marcar a minha visita <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
       </a>
     </div>
 
@@ -96,9 +116,9 @@
               target="_blank"
               rel="noreferrer"
             >
-              Marca o teu momento <span aria-hidden="true">↗</span>
+              Marca o teu momento <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
             </a>
-            <a class="text-link" href="#experiencia">Descobre a Man Space <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#experiencia">Descobre a Man Space <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down"></use></svg></a>
           </div>
         </div>
 
@@ -132,7 +152,7 @@
             <p>
               Técnica, consistência e um ambiente feito para te sentires no teu elemento. Sem excessos — apenas aquilo que importa.
             </p>
-            <a class="text-link text-link--dark" href="#servicos">Conhecer os serviços <span aria-hidden="true">↘</span></a>
+            <a class="text-link text-link--dark" href="#servicos">Conhecer os serviços <svg class="icon" aria-hidden="true"><use href="#icon-arrow-down-right"></use></svg></a>
           </div>
 
           <div class="experience__signature" data-reveal aria-label="Man Space, desde Matosinhos">
@@ -178,7 +198,7 @@
                 rel="noreferrer"
                 aria-label="Agendar Barbearia Premium"
               >
-                <span>Agendar</span><b aria-hidden="true">↗</b>
+                <span>Agendar</span><i class="service-card__icon" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></i>
               </a>
             </article>
 
@@ -198,7 +218,7 @@
                 rel="noreferrer"
                 aria-label="Agendar experiência Man Space VIP"
               >
-                <span>Agendar</span><b aria-hidden="true">↗</b>
+                <span>Agendar</span><i class="service-card__icon" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></i>
               </a>
             </article>
 
@@ -218,7 +238,7 @@
                 rel="noreferrer"
                 aria-label="Agendar Imagem e Transformação"
               >
-                <span>Agendar</span><b aria-hidden="true">↗</b>
+                <span>Agendar</span><i class="service-card__icon" aria-hidden="true"><svg class="icon"><use href="#icon-arrow-up-right"></use></svg></i>
               </a>
             </article>
           </div>
@@ -258,8 +278,8 @@
                 href="https://maps.google.com/?q=Avenida+da+Rep%C3%BAblica+606,+Matosinhos"
                 target="_blank"
                 rel="noreferrer"
-              >Abrir no mapa <span aria-hidden="true">↗</span></a>
-              <a class="text-link text-link--dark" href="https://www.instagram.com/manspace.pt/" target="_blank" rel="noreferrer">Instagram <span aria-hidden="true">↗</span></a>
+              >Abrir no mapa <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+              <a class="text-link text-link--dark" href="https://www.instagram.com/manspace.pt/" target="_blank" rel="noreferrer">Instagram <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
             </div>
           </div>
 
@@ -294,7 +314,7 @@
             rel="noreferrer"
             data-reveal
           >
-            Marcar agora <span aria-hidden="true">↗</span>
+            Marcar agora <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
           </a>
         </div>
       </section>
@@ -303,15 +323,18 @@
     <footer class="site-footer">
       <div class="container site-footer__top">
         <a class="brand brand--footer" href="#inicio" aria-label="Voltar ao início">
-          <span class="brand__mark" aria-hidden="true">M</span>
-          <span class="brand__name">MAN<span>SPACE</span></span>
+          <span class="brand__lockup" aria-hidden="true">
+            <span class="brand__monogram">M</span>
+            <span class="brand__wordmark">MAN SPACE</span>
+            <span class="brand__descriptor"><i></i>MALE CONCEPT<i></i></span>
+          </span>
         </a>
         <p>Male Concept<br />Matosinhos, Porto</p>
-        <a href="https://www.instagram.com/manspace.pt/" target="_blank" rel="noreferrer">@manspace.pt <span aria-hidden="true">↗</span></a>
+        <a href="https://www.instagram.com/manspace.pt/" target="_blank" rel="noreferrer">@manspace.pt <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
       </div>
       <div class="container site-footer__bottom">
         <small>© <span data-year></span> Man Space. Todos os direitos reservados.</small>
-        <a href="#inicio">Voltar ao topo ↑</a>
+        <a href="#inicio">Voltar ao topo <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up"></use></svg></a>
       </div>
     </footer>
 
@@ -321,7 +344,7 @@
       target="_blank"
       rel="noreferrer"
     >
-      <span class="status-dot" aria-hidden="true"></span> Agendar agora <b aria-hidden="true">↗</b>
+      <span class="status-dot" aria-hidden="true"></span> Agendar agora <svg class="icon" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
     </a>
 
     <script src="script.js"></script>
