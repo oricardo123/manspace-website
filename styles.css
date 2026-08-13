@@ -94,11 +94,7 @@ button { color: inherit; font: inherit; }
 }
 
 .brand { display: inline-flex; align-items: center; width: max-content; color: var(--camel-light); }
-.brand__lockup { display: flex; flex-direction: column; align-items: center; width: 126px; color: currentColor; line-height: 1; }
-.brand__monogram { height: 28px; font-family: var(--brand-display); font-size: 3rem; font-weight: 500; line-height: .67; letter-spacing: -.16em; transform: translateX(-.07em); }
-.brand__wordmark { margin-top: .16rem; font-family: var(--brand-display); font-size: .83rem; font-weight: 600; letter-spacing: .28em; line-height: .85; white-space: nowrap; transform: translateX(.14em); }
-.brand__descriptor { display: flex; align-items: center; gap: .42rem; width: 100%; margin-top: .32rem; font-family: var(--sans); font-size: .29rem; font-weight: 700; letter-spacing: .25em; line-height: 1; white-space: nowrap; }
-.brand__descriptor i { flex: 1; height: 1px; background: currentColor; opacity: .75; }
+.brand__monogram { display: block; width: 34px; height: 40px; overflow: visible; font-family: var(--brand-display); font-size: 3.8rem; font-weight: 500; line-height: .72; letter-spacing: -.18em; transform: translateX(-.1em); }
 
 .primary-nav { display: flex; align-items: center; gap: clamp(1.4rem, 2.8vw, 3.5rem); }
 .nav-link { position: relative; padding: .45rem 0; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; opacity: .7; transition: opacity .25s ease; }
